@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>TaskPlan - Orçamento</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body onload="carregarOrcamento()">
+
+<header>
+  <h1>TASKPLAN</h1>
+</header>
+
+<main class="container">
+
+  <section class="card">
+    <h2>Orçamento do Projeto</h2>
+
+    <table>
+      <thead>
+        <tr>
+          <th>Tarefa</th>
+          <th>Valor/h</th>
+          <th>Horas</th>
+          <th>Custo</th>
+        </tr>
+      </thead>
+      <tbody id="tabela"></tbody>
+    </table>
+
+    <div class="resumo">
+      <div>
+        <p>Total de Tarefas</p>
+        <strong id="totalTarefas">0</strong>
+      </div>
+
+      <div>
+        <p>Total de Horas</p>
+        <strong id="totalHoras">0h</strong>
+      </div>
+
+      <div>
+        <p>Custo Total</p>
+        <strong id="totalCusto">R$ 0</strong>
+      </div>
+    </div>
+
+    <button onclick="voltar()">Voltar para Tarefas</button>
+
+  </section>
+
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>

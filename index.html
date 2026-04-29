@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>TaskPlan - Tarefas</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>TASKPLAN</h1>
+</header>
+
+<main class="container">
+
+  <section class="card">
+    <h2>Minhas Tarefas</h2>
+
+    <div class="form-inicio">
+      <label>Nome da tarefa</label>
+      <input type="text" id="nome" placeholder="Ex: Criar layout do site">
+    </div>
+
+    <div class="form-inicio">
+      <label>Quantidade de horas</label>
+      <input type="number" id="horas" placeholder="Ex: 5">
+    </div>
+
+    <div class="form-inicio">
+      <label>Nível de urgência</label>
+      <select id="urgencia">
+        <option value="0">Baixa</option>
+        <option value="20">Média</option>
+        <option value="50">Alta</option>
+      </select>
+    </div>
+
+    <button onclick="addTask()">+ Nova Tarefa</button>
+
+    <h3>Lista de Tarefas</h3>
+    <ul id="lista"></ul>
+
+    <div class="form-inicio">
+      <label>Valor da hora (R$)</label>
+      <input type="number" id="valorHora" value="50">
+    </div>
+
+    <div class="form-inicio">
+      <label>Imposto (%)</label>
+      <input type="number" id="imposto" value="10">
+    </div>
+
+    <button onclick="irParaOrcamento()">Calcular Orçamento</button>
+
+  </section>
+
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
